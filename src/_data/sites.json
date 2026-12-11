@@ -22,6 +22,24 @@
             "en": "The results for ⿰日月 include 明 and 盟."
           }
         }
+      },
+      {
+        "name": {
+          "ja": "Mojidata Map",
+          "en": "Mojidata Map"
+        },
+        "url": "https://mojidata-map.ryusei.dev/",
+        "description": {
+          "ja": "Unicodeの文字を名前や符号位置で探し、属性を調べたり、選んだ文字を編集バッファに集めたりできます。",
+          "en": "Find Unicode characters by name or code point, inspect their properties, and collect them in an editing buffer."
+        },
+        "screenshot": {
+          "file": "mojidata-map.webp",
+          "alt": {
+            "ja": "文字マップで「あ」を選び、U+3042の属性を表示した画面",
+            "en": "The character map with あ selected and its U+3042 properties displayed."
+          }
+        }
       }
     ]
   },
@@ -90,6 +108,24 @@
           "alt": {
             "ja": "Cの和音を入力し、構成音を格子上に表示した画面",
             "en": "A grid highlights the notes of a C major chord."
+          }
+        }
+      },
+      {
+        "name": {
+          "ja": "SunVox Projects",
+          "en": "SunVox Projects"
+        },
+        "url": "https://sunvox-projects.ryusei.dev/",
+        "description": {
+          "ja": "SunVoxの楽曲をブラウザで再生し、シンセ音源の音を試せます。",
+          "en": "Play SunVox tracks and try out synthesizer instruments in your browser."
+        },
+        "screenshot": {
+          "file": "sunvox-projects.webp",
+          "alt": {
+            "ja": "音源一覧から選んだKarplus-Strong Pluck 4chの設定と鍵盤",
+            "en": "The instrument browser with controls and a keyboard for Karplus-Strong Pluck 4ch."
           }
         }
       }

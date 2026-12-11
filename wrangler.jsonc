@@ -11,6 +11,10 @@
     {
       "pattern": "ryusei.dev",
       "custom_domain": true
+    },
+    {
+      "pattern": "www.ryusei.dev",
+      "custom_domain": true
     }
   ]
 }

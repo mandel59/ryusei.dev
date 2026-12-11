@@ -19,7 +19,8 @@ npx wrangler login
 npm run deploy
 ```
 
-`wrangler.jsonc` のカスタムドメイン設定により `ryusei.dev` に公開します。
+`wrangler.jsonc` のカスタムドメイン設定により `ryusei.dev` と `www.ryusei.dev` で同じサイトマップを配信します。
+`mandel59.ryusei.dev` からポートフォリオへの転送は既存の設定が担当します。
 Cloudflare アカウント内に `ryusei.dev` の有効なゾーンが必要です。
 同じホスト名に既存の Web 用 DNS レコード（A / AAAA / CNAME）がある場合は、
 カスタムドメインへの切り替え時に置き換えが必要です。
