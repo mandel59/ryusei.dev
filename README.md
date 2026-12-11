@@ -19,13 +19,7 @@ npx wrangler login
 npm run deploy
 ```
 
-`wrangler.jsonc` のカスタムドメイン設定により `ryusei.dev` と `www.ryusei.dev` で同じサイトマップを配信します。
-`mandel59.ryusei.dev` からポートフォリオへの転送は既存の設定が担当します。
-Cloudflare アカウント内に `ryusei.dev` の有効なゾーンが必要です。
-同じホスト名に既存の Web 用 DNS レコード（A / AAAA / CNAME）がある場合は、
-カスタムドメインへの切り替え時に置き換えが必要です。
-Cloudflare の DNS 設定で対象のレコードを削除してからデプロイしてください。
-Wrangler の置き換え確認を承認してもエラー `100117` が返る場合は、
-DNS 編集権限を持つ認証で既存レコードを削除する必要があります。
+`wrangler.jsonc` の Workers ルートで、Cloudflare のプロキシを経由する `ryusei.dev/*` と `www.ryusei.dev/*` にサイトマップを配信します。
+`mandel59.ryusei.dev` のポートフォリオ転送は別の設定で管理します。
 
 デプロイ前には自動でビルドが実行されます。設定とアップロード内容は `npm run deploy -- --dry-run` で確認できます。

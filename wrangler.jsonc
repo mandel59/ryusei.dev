@@ -9,12 +9,12 @@
   },
   "routes": [
     {
-      "pattern": "ryusei.dev",
-      "custom_domain": true
+      "pattern": "ryusei.dev/*",
+      "zone_name": "ryusei.dev"
     },
     {
-      "pattern": "www.ryusei.dev",
-      "custom_domain": true
+      "pattern": "www.ryusei.dev/*",
+      "zone_name": "ryusei.dev"
     }
   ]
 }
