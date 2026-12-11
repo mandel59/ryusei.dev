@@ -3,10 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "dev": "eleventy --serve",
+    "deploy": "wrangler deploy",
+    "build": "eleventy",
+    "preview": "npm run build && wrangler dev",
+    "predeploy": "npm run build"
   },
   "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "open-props": "^1.7.23",
     "wrangler": "^4.148.0"
   }
 }
