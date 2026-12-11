@@ -1,0 +1,52 @@
+[
+  {
+    "category": "文字・漢字",
+    "sites": [
+      {
+        "name": "Mojidata Web App",
+        "url": "https://mojidata.ryusei.dev/",
+        "description": "字形の構成や読み、画数などから漢字を検索し、一字ずつ詳しい情報を調べられます。",
+        "screenshot": { "file": "mojidata.webp", "alt": "「⿰日月」の検索結果に「明」「盟」などの字形が並ぶ画面" }
+      }
+    ]
+  },
+  {
+    "category": "ゲーム・パズル",
+    "sites": [
+      {
+        "name": "カタヅメ",
+        "url": "https://katazume.ryusei.dev/",
+        "description": "変数や関数を表す図形を組み合わせて、指定された型の式を作るパズルです。",
+        "screenshot": { "file": "katazume.webp", "alt": "「対をつくる」の編集領域に、AとBを入れる空欄がある盤面" }
+      },
+      {
+        "name": "曲面囲碁",
+        "url": "https://kyokugo.ryusei.dev/",
+        "description": "球面やトーラスの碁盤で、AIや同じ端末の相手と対局できます。",
+        "screenshot": { "file": "kyokugo.webp", "alt": "ドーナツ形の碁盤に黒石と白石を置いた8手目の局面" }
+      }
+    ]
+  },
+  {
+    "category": "音楽",
+    "sites": [
+      {
+        "name": "Midivis",
+        "url": "https://midivis.ryusei.dev/",
+        "description": "MIDI機器で弾いた音を格子に表示し、音程の関係や和音を目で追えます。",
+        "screenshot": { "file": "midivis.webp", "alt": "Cの和音を入力し、構成音を格子上に表示した画面" }
+      }
+    ]
+  },
+  {
+    "category": "計算",
+    "sites": [
+      {
+        "name": "PPI Calc",
+        "url": "https://ppicalc.ryusei.dev/",
+        "description": "画面サイズと解像度から、ディスプレイの画素密度や実寸を計算できます。",
+        "screenshot": { "file": "ppicalc.webp", "alt": "27インチ、1920×1080のディスプレイの計算結果" }
+      }
+    ]
+  }
+]
