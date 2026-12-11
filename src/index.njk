@@ -1,22 +1,32 @@
 ---
 layout: base.njk
-title: サイトマップ
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ languages[lang].url }}index.html"
 ---
 <header>
-  <h1><span class="domain-name">ryusei.dev</span> サイトマップ</h1>
+  <h1><span class="domain-name">ryusei.dev</span> {{ languages[lang].title }}</h1>
+  <nav aria-label="{{ languages[lang].navigation }}">
+    {% for code, language in languages %}
+    {% if code == lang %}<span lang="{{ code }}" aria-current="page">{{ language.name }}</span>
+    {% else %}<a href="{{ language.url }}" lang="{{ code }}" hreflang="{{ code }}">{{ language.name }}</a>{% endif %}
+    {% endfor %}
+  </nav>
 </header>
 {% for group in sites %}
 <section>
-  <h2>{{ group.category }}</h2>
+  <h2>{{ group.category[lang] }}</h2>
   <ul>
     {% for site in group.sites %}
     <li>
       <a class="entry" href="{{ site.url }}">
-        <h3>{{ site.name }}</h3>
+        <h3>{{ site.name[lang] }}</h3>
         {% if site.screenshot %}
-        <img src="/assets/screenshots/{{ site.screenshot.file }}" alt="{{ site.screenshot.alt }}" width="1000" height="675"{% if not loop.first or group != sites[0] %} loading="lazy"{% endif %}>
+        <img src="/assets/screenshots/{{ site.screenshot.file }}" alt="{{ site.screenshot.alt[lang] }}" width="1000" height="675"{% if not loop.first or group != sites[0] %} loading="lazy"{% endif %}>
         {% endif %}
-        <p>{{ site.description }}</p>
+        <p>{{ site.description[lang] }}</p>
         <small>{{ site.url | hostname }}</small>
       </a>
     </li>

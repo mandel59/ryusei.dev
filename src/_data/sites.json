@@ -1,51 +1,123 @@
 [
   {
-    "category": "文字・漢字",
+    "category": {
+      "ja": "文字・漢字",
+      "en": "Characters and kanji"
+    },
     "sites": [
       {
-        "name": "Mojidata Web App",
+        "name": {
+          "ja": "Mojidata Web App",
+          "en": "Mojidata Web App"
+        },
         "url": "https://mojidata.ryusei.dev/",
-        "description": "字形の構成や読み、画数などから漢字を検索し、一字ずつ詳しい情報を調べられます。",
-        "screenshot": { "file": "mojidata.webp", "alt": "「⿰日月」の検索結果に「明」「盟」などの字形が並ぶ画面" }
+        "description": {
+          "ja": "字形の構成や読み、画数などから漢字を検索し、一字ずつ詳しい情報を調べられます。",
+          "en": "Look up kanji by their components, readings, or stroke counts, then explore the data for each character."
+        },
+        "screenshot": {
+          "file": "mojidata.webp",
+          "alt": {
+            "ja": "「⿰日月」の検索結果に「明」「盟」などの字形が並ぶ画面",
+            "en": "The results for ⿰日月 include 明 and 盟."
+          }
+        }
       }
     ]
   },
   {
-    "category": "ゲーム・パズル",
+    "category": {
+      "ja": "ゲーム・パズル",
+      "en": "Games and puzzles"
+    },
     "sites": [
       {
-        "name": "カタヅメ",
+        "name": {
+          "ja": "カタヅメ",
+          "en": "Katazume"
+        },
         "url": "https://katazume.ryusei.dev/",
-        "description": "変数や関数を表す図形を組み合わせて、指定された型の式を作るパズルです。",
-        "screenshot": { "file": "katazume.webp", "alt": "「対をつくる」の編集領域に、AとBを入れる空欄がある盤面" }
+        "description": {
+          "ja": "変数や関数を表す図形を組み合わせて、指定された型の式を作るパズルです。",
+          "en": "Fit shapes representing variables and functions together to build an expression of the requested type."
+        },
+        "screenshot": {
+          "file": "katazume.webp",
+          "alt": {
+            "ja": "「対をつくる」の編集領域に、AとBを入れる空欄がある盤面",
+            "en": "A pair under construction, with empty slots for A and B."
+          }
+        }
       },
       {
-        "name": "曲面囲碁",
+        "name": {
+          "ja": "曲面囲碁",
+          "en": "Go on Surfaces"
+        },
         "url": "https://kyokugo.ryusei.dev/",
-        "description": "球面やトーラスの碁盤で、AIや同じ端末の相手と対局できます。",
-        "screenshot": { "file": "kyokugo.webp", "alt": "ドーナツ形の碁盤に黒石と白石を置いた8手目の局面" }
+        "description": {
+          "ja": "球面やトーラスの碁盤で、AIや同じ端末の相手と対局できます。",
+          "en": "Play Go on a sphere or a torus against the computer or another player on the same device."
+        },
+        "screenshot": {
+          "file": "kyokugo.webp",
+          "alt": {
+            "ja": "ドーナツ形の碁盤に黒石と白石を置いた8手目の局面",
+            "en": "Black and white stones on a toroidal board after eight moves."
+          }
+        }
       }
     ]
   },
   {
-    "category": "音楽",
+    "category": {
+      "ja": "音楽",
+      "en": "Music"
+    },
     "sites": [
       {
-        "name": "Midivis",
+        "name": {
+          "ja": "Midivis",
+          "en": "Midivis"
+        },
         "url": "https://midivis.ryusei.dev/",
-        "description": "MIDI機器で弾いた音を格子に表示し、音程の関係や和音を目で追えます。",
-        "screenshot": { "file": "midivis.webp", "alt": "Cの和音を入力し、構成音を格子上に表示した画面" }
+        "description": {
+          "ja": "MIDI機器で弾いた音を格子に表示し、音程の関係や和音を目で追えます。",
+          "en": "Play notes on a MIDI instrument and see their intervals and chords on a grid."
+        },
+        "screenshot": {
+          "file": "midivis.webp",
+          "alt": {
+            "ja": "Cの和音を入力し、構成音を格子上に表示した画面",
+            "en": "A grid highlights the notes of a C major chord."
+          }
+        }
       }
     ]
   },
   {
-    "category": "計算",
+    "category": {
+      "ja": "計算",
+      "en": "Calculators"
+    },
     "sites": [
       {
-        "name": "PPI Calc",
+        "name": {
+          "ja": "PPI Calc",
+          "en": "PPI Calc"
+        },
         "url": "https://ppicalc.ryusei.dev/",
-        "description": "画面サイズと解像度から、ディスプレイの画素密度や実寸を計算できます。",
-        "screenshot": { "file": "ppicalc.webp", "alt": "27インチ、1920×1080のディスプレイの計算結果" }
+        "description": {
+          "ja": "画面サイズと解像度から、ディスプレイの画素密度や実寸を計算できます。",
+          "en": "Calculate a display’s pixel density and physical dimensions from its diagonal size and resolution."
+        },
+        "screenshot": {
+          "file": "ppicalc.webp",
+          "alt": {
+            "ja": "27インチ、1920×1080のディスプレイの計算結果",
+            "en": "Results for a 27-inch display with a resolution of 1920 × 1080."
+          }
+        }
       }
     ]
   }

@@ -1,0 +1,16 @@
+{
+  "ja": {
+    "name": "日本語",
+    "url": "/",
+    "title": "サイトマップ",
+    "navigation": "表示言語",
+    "portfolio": "作者のポートフォリオ"
+  },
+  "en": {
+    "name": "English",
+    "url": "/en/",
+    "title": "Site directory",
+    "navigation": "Language",
+    "portfolio": "Author’s portfolio"
+  }
+}

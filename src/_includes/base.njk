@@ -1,13 +1,18 @@
 <!doctype html>
-<html lang="ja">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ title }} | ryusei.dev</title>
+  <title>{{ title or languages[lang].title }} | ryusei.dev</title>
+  {% if pagination %}
+  {% for code, language in languages %}
+  <link rel="alternate" hreflang="{{ code }}" href="https://ryusei.dev{{ language.url }}">
+  {% endfor %}
+  {% endif %}
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <main>{{ content | safe }}</main>
-  <footer><a href="https://mandel59.github.io/">作者のポートフォリオ</a></footer>
+  <footer><a href="https://mandel59.github.io/">{{ languages[lang].portfolio }}</a></footer>
 </body>
 </html>
