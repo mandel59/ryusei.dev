@@ -1,16 +1,14 @@
 # ryusei.dev
 
-Cloudflare Workers の静的アセット配信を使います。ビルドは不要です。
+ryusei.dev で公開しているサイトを用途別に紹介します。Eleventy と Nunjucks で HTML を生成し、Open Props を使った CSS とともに Cloudflare Workers の静的アセットとして配信します。
 
-- `/` は `https://mandel59.github.io/` に 307 リダイレクトします。
-- `/.well-known/nostr.json` は `public/` から配信します。
+## 編集と確認
 
-## ローカル開発
+初回は `npm ci`、編集時は `npm run dev` を実行します。掲載内容は `src/_data/sites.json`、画面構成は `src/index.njk`、スタイルは `src/assets/style.css` で編集します。
 
-```sh
-npm ci
-npm run dev
-```
+サイトは分類内の表示順に追加します。スクリーンショットを載せる場合は 1000 × 675 ピクセルの WebP を `src/assets/screenshots/` に保存し、`screenshot.file` にファイル名、`screenshot.alt` に画面の内容を記入します。画像がないサイトは `screenshot` を省略できます。
+
+`npm run build` は `dist/` にサイトを生成し、`public/.well-known/` を同じパスにコピーします。`npm run preview` で Wrangler を起動すると、トップページ、Nostr の検証ファイル、404 応答をローカルで確認できます。
 
 ## デプロイ
 
@@ -27,4 +25,4 @@ Cloudflare の DNS 設定で対象のレコードを削除してからデプロ�
 Wrangler の置き換え確認を承認してもエラー `100117` が返る場合は、
 DNS 編集権限を持つ認証で既存レコードを削除する必要があります。
 
-設定とアップロード内容は `npm run deploy -- --dry-run` で確認できます。
+デプロイ前には自動でビルドが実行されます。設定とアップロード内容は `npm run deploy -- --dry-run` で確認できます。
