@@ -84,6 +84,24 @@
             "en": "Black and white stones on a toroidal board after eight moves."
           }
         }
+      },
+      {
+        "name": {
+          "ja": "FPV Drone Sim",
+          "en": "FPV Drone Sim"
+        },
+        "url": "https://dronesim.ryusei.dev/",
+        "description": {
+          "ja": "一人称視点でドローンを操縦し、コース上のゲートを順にくぐってタイムを競えます。",
+          "en": "Practice flying a drone from a first-person view and race through gates in your browser."
+        },
+        "screenshot": {
+          "file": "dronesim.webp",
+          "alt": {
+            "ja": "赤い納屋の前にある緑のゲートに向かって草地を飛ぶデモ画面",
+            "en": "A first-person view of the drone flying across a field toward a green gate in front of a red barn."
+          }
+        }
       }
     ]
   },
